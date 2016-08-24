@@ -9,7 +9,7 @@ There is no init system yet, I plan to use busybox or toybox as an integrated Un
 
 A major part of the work consisted in adapting the m68k-classic interrupt handling routines (arch/m68k/kernel/ints.c, etc.) to the first generation of the m68k series. The original 68000 CPU found in the Atari ST differs from the models later in the family, because it does neither have a vector base register nor store the vector numbers on the exception stack. Therefore new routines in arch/m68k/kernel/entry.S were necessary. Other than that, the hwreg_present assembler routines (arch/m68k/mm/hwtest.c), used to check for the presence of hardware were adapted.
 
-Apart from that, the code to enable the MMU in arch/m68k/kernel/head.S was removed for obvious reasons, and arch/m68k/kernel/setup_mm.c was adapted to handle MMU-less CPUs.
+Apart from that, the code to enable the MMU in arch/m68k/kernel/head.S was removed for obvious reasons, and arch/m68k/kernel/setup_mm.c was adapted to handle MMU-less CPUs. It should now be easy to port Linux on the Amiga 500 or the original Apple Macintosh as well, since they are using the same setup_arch() function and are 68000-based.
 
 I am going to restructure the commits soon according to the standards published under https://kernelnewbies.org/UpstreamMerge/SubmittingPatches.
 
