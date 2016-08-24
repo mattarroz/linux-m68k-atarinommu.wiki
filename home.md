@@ -19,5 +19,7 @@ The main modification was the removal of some 68020 code that does not work on A
 
 For some reason, the bootloader complains about "missing cookiejars" when using TOS versions other than 2.06.
 
+The Atari emulator hatari (https://hatari.tuxfamily.org/) turned out to be a great debugging tool.
+
 The m68k cross-compiler can be downloaded under:
 https://www.kernel.org/pub/tools/crosstool/
