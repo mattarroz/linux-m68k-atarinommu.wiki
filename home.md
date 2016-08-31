@@ -26,3 +26,5 @@ https://www.kernel.org/pub/tools/crosstool/
 
 This is my real ST:
 ![DSC_0036](/uploads/1d3ce565ab21f453bf91bcdc58b45e5b/DSC_0036.JPG)
+
+Sorry for the bad photo. I bought this machine in the early 2000's for about 50 €, if my memory serves correctly.
