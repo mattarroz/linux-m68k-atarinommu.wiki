@@ -23,3 +23,6 @@ The Atari emulator hatari (https://hatari.tuxfamily.org/) turned out to be a gre
 
 The m68k cross-compiler can be downloaded under:
 https://www.kernel.org/pub/tools/crosstool/
+
+This is my real ST:
+![DSC_0036](/uploads/1d3ce565ab21f453bf91bcdc58b45e5b/DSC_0036.JPG)
