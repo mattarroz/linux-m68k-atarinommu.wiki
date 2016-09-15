@@ -1,19 +1,6 @@
-Compiling uclibc:
+It turned out that the compiler I used to compile the kernel produced strange internal errors when trying to compile uClibc. So I needed to build the latest gcc as well.
 
-1. Download https://www.uclibc.org/downloads/uClibc-0.9.33.2.tar.bz2
-2. make allnoconfig
-3. Make sure you installed the kernel headers using "make headers_install ARCH=m68k INSTALL_HDR_PATH=/path"; then "make menuconfig" and set kernel header and cross-compiler path (to be downloaded <a href=https://www.kernel.org/pub/tools/crosstool/>here</a>). I added an additional CFLAG '-m68000'; don't know if this is really necessary. Furthermore, I got an <a href=https://gcc.gnu.org/bugzilla/show_bug.cgi?id=77463>internal gcc error</a>. As a workaround I did the following:
-
-In Rules.mak, search for "Os" and comment out the following lines:
-
-$(eval $(call check-gcc-var,-Os))
-ifneq ($(CFLAG_-Os),)
-OPTIMIZATION += $(CFLAG_-Os)
-else
-$(eval $(call check-gcc-var,-O2))
-OPTIMIZATION += $(CFLAG_-O2)
-endif
-
-4. run "make"
-
-Compiling busybox:
+I've tried to include all necessary files, apart from
+binutils-2.27.tar.bz2
+gcc-6.2.0.tar.bz2
+which need to be downloaded separately, into [build-binutils-gcc-uClibc-busybox.tar.bz2](/uploads/a6d6e55d9e60fcb6dee52df9a47f9157/build-binutils-gcc-uClibc-busybox.tar.bz2) ... the (untested) script to build binutils, gcc, uClibc and busybox is named build-binutils-gcc-uClibc-busybox.sh. The script is just a note for myself on which steps I performed to build everything, so don't rely on it. Busybox would not compile without the patch included in the tarball. The .config files for busybox and uClibc are included as well.
