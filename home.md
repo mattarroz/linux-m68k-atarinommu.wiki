@@ -4,7 +4,8 @@ My project is to integrate the nommu and classic m68k code, in order to run Linu
 
 The current status of the project is that the kernel boots without any errors:
 ![grab0001](/uploads/511f8dbfcaf9b0b5a5bbf0f6cce7d89a/grab0001.png)
-<iframe width="560" height="315" src="https://www.youtube.com/embed/H0SJbXSJP8k" frameborder="0" allowfullscreen></iframe>
+
+See also the <a href=https://youtu.be/H0SJbXSJP8k>screengrab video</a>.
 
 There is no init system yet, I plan to use busybox or toybox as an integrated Unix environment. My first attempts to do this are documented <a href=https://ford.biologie.hu-berlin.de/matze/linux-m68k-atarinommu/wikis/compiling-uclibc-and-busybox>here</a>
 
